@@ -1,24 +1,25 @@
-&#x20;\<div align="center">
+
+<div align="center">
 
 # Hi there, I'm Yash Sargar 👋
 
 ### .NET Backend Developer | Full-Stack Engineer | Aspiring AI Engineer
 
-\<p>
-&#x20; \<a href="[https://github.com/ysargar500](https://github.com/ysargar500)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/yash-sargar-30v05/](https://www.linkedin.com/in/yash-sargar-30v05/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:yashsargar2000\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-\</p>
+<p>
+  <a href="https://github.com/ysargar500">
+    <img src="https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/yash-sargar-30v05/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:yashsargar2000@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00AEEF&center=true&vCenter=true&width=750&lines=Building+Scalable+.NET+Backend+Systems;Developing+Enterprise+ERP+Applications;Exploring+Agentic+AI+and+LLM+Systems;Turning+Complex+Business+Logic+Into+Solutions](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=20\&pause=1000\&color=00AEEF\&center=true\&vCenter=true\&width=750\&lines=Building+Scalable+.NET+Backend+Systems;Developing+Enterprise+ERP+Applications;Exploring+Agentic+AI+and+LLM+Systems;Turning+Complex+Business+Logic+Into+Solutions)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00AEEF&center=true&vCenter=true&width=750&lines=Building+Scalable+.NET+Backend+Systems;Developing+Enterprise+ERP+Applications;Exploring+Agentic+AI+and+LLM+Systems;Turning+Complex+Business+Logic+Into+Solutions" alt="Typing SVG"/>
 
-\</div>
+</div>
 
 ---
 
@@ -45,25 +46,53 @@ I'm currently expanding my expertise into **Applied AI, Agentic AI, LLM-based ap
 
 **Level 1: Programming Languages**
 
-\<p>   \<a href="[https://skillicons.dev](https://skillicons.dev)">     \<img src="[https://skillicons.dev/icons?i=cs,python,js,ts&perline=10](https://skillicons.dev/icons?i=cs,python,js,ts\&perline=10)" alt="Programming Languages"/>   \</a> \</p>
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,python,js,ts&perline=10" alt="Programming Languages"/>
+  </a>
+</p>
 
 **Level 2: Backend & Frontend Ecosystem**
 
-\<p>   \<a href="[https://skillicons.dev](https://skillicons.dev)">     \<img src="[https://skillicons.dev/icons?i=dotnet,react,nodejs,html,css&perline=10](https://skillicons.dev/icons?i=dotnet,react,nodejs,html,css\&perline=10)" alt="Backend and Frontend"/>   \</a> \</p>
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=dotnet,react,nodejs,html,css&perline=10" alt="Backend and Frontend"/>
+  </a>
+</p>
 
-\<p>   \<img src="[https://img.shields.io/badge/ASP.NET%20Core-512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET%20Core-512BD4.svg?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt="ASP.NET Core"/>   \<img src="[https://img.shields.io/badge/Entity%20Framework%20Core-512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4.svg?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt="Entity Framework Core"/>   \<img src="[https://img.shields.io/badge/Dapper-512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/Dapper-512BD4.svg?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt="Dapper"/>   \<img src="[https://img.shields.io/badge/REST%20API-009688.svg?style=for-the-badge](https://img.shields.io/badge/REST%20API-009688.svg?style=for-the-badge)" alt="REST API"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core"/>
+  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core"/>
+  <img src="https://img.shields.io/badge/Dapper-512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white" alt="Dapper"/>
+  <img src="https://img.shields.io/badge/REST%20API-009688.svg?style=for-the-badge" alt="REST API"/>
+</p>
 
 **Level 3: Architecture & Backend Engineering**
 
-\<p>   \<img src="[https://img.shields.io/badge/Clean%20Architecture-0078D4.svg?style=for-the-badge](https://img.shields.io/badge/Clean%20Architecture-0078D4.svg?style=for-the-badge)" alt="Clean Architecture"/>   \<img src="[https://img.shields.io/badge/CQRS-6A5ACD.svg?style=for-the-badge](https://img.shields.io/badge/CQRS-6A5ACD.svg?style=for-the-badge)" alt="CQRS"/>   \<img src="[https://img.shields.io/badge/MediatR-512BD4.svg?style=for-the-badge](https://img.shields.io/badge/MediatR-512BD4.svg?style=for-the-badge)" alt="MediatR"/>   \<img src="[https://img.shields.io/badge/JWT%20Authentication-000000.svg?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT%20Authentication-000000.svg?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)" alt="JWT"/>   \<img src="[https://img.shields.io/badge/Dependency%20Injection-0078D4.svg?style=for-the-badge](https://img.shields.io/badge/Dependency%20Injection-0078D4.svg?style=for-the-badge)" alt="Dependency Injection"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Clean%20Architecture-0078D4.svg?style=for-the-badge" alt="Clean Architecture"/>
+  <img src="https://img.shields.io/badge/CQRS-6A5ACD.svg?style=for-the-badge" alt="CQRS"/>
+  <img src="https://img.shields.io/badge/MediatR-512BD4.svg?style=for-the-badge" alt="MediatR"/>
+  <img src="https://img.shields.io/badge/JWT%20Authentication-000000.svg?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+  <img src="https://img.shields.io/badge/Dependency%20Injection-0078D4.svg?style=for-the-badge" alt="Dependency Injection"/>
+</p>
 
 ---
 
 ### 🗄️ Databases, Cloud & DevOps
 
-\<p>   \<a href="[https://skillicons.dev](https://skillicons.dev)">     \<img src="[https://skillicons.dev/icons?i=docker,redis,postgres,azure,linux,git,github,githubactions&perline=10](https://skillicons.dev/icons?i=docker,redis,postgres,azure,linux,git,github,githubactions\&perline=10)" alt="Databases and DevOps"/>   \</a> \</p>
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,redis,postgres,azure,linux,git,github,githubactions&perline=10" alt="Databases and DevOps"/>
+  </a>
+</p>
 
-\<p>   \<img src="[https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927.svg?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927.svg?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" alt="SQL Server"/>   \<img src="[https://img.shields.io/badge/SQL%20Optimization-4479A1.svg?style=for-the-badge](https://img.shields.io/badge/SQL%20Optimization-4479A1.svg?style=for-the-badge)" alt="SQL Optimization"/>   \<img src="[https://img.shields.io/badge/Docker%20Compose-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker%20Compose-2496ED.svg?style=for-the-badge\&logo=docker\&logoColor=white)" alt="Docker Compose"/>   \<img src="[https://img.shields.io/badge/CI%2FCD-2088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/CI%2FCD-2088FF.svg?style=for-the-badge\&logo=githubactions\&logoColor=white)" alt="CI/CD"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927.svg?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/SQL%20Optimization-4479A1.svg?style=for-the-badge" alt="SQL Optimization"/>
+  <img src="https://img.shields.io/badge/Docker%20Compose-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose"/>
+  <img src="https://img.shields.io/badge/CI%2FCD-2088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD"/>
+</p>
 
 ---
 
@@ -71,20 +100,29 @@ I'm currently expanding my expertise into **Applied AI, Agentic AI, LLM-based ap
 
 **Level 1: Programming & Data Science**
 
-\<p>   \<a href="[https://skillicons.dev](https://skillicons.dev)">     \<img src="[https://skillicons.dev/icons?i=python&perline=10](https://skillicons.dev/icons?i=python\&perline=10)" alt="Python"/>   \</a>   \<img src="[https://img.shields.io/badge/NumPy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243.svg?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy"/>   \<img src="[https://img.shields.io/badge/Pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458.svg?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/NumPy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+</p>
 
 **Level 2: Generative AI & LLM Engineering**
 
-\<p>   \<img src="[https://img.shields.io/badge/OpenAI-412991.svg?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI-412991.svg?style=for-the-badge\&logo=openai\&logoColor=white)" alt="OpenAI"/>   \<img src="[https://img.shields.io/badge/Semantic%20Kernel-512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/Semantic%20Kernel-512BD4.svg?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt="Semantic Kernel"/>   \<img src="[https://img.shields.io/badge/LLM%20Integration-000000.svg?style=for-the-badge](https://img.shields.io/badge/LLM%20Integration-000000.svg?style=for-the-badge)" alt="LLM Integration"/>   \<img src="[https://img.shields.io/badge/Prompt%20Engineering-6A5ACD.svg?style=for-the-badge](https://img.shields.io/badge/Prompt%20Engineering-6A5ACD.svg?style=for-the-badge)" alt="Prompt Engineering"/> \</p>
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991.svg?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
+  <img src="https://img.shields.io/badge/Semantic%20Kernel-512BD4.svg?style=for-the-badge&logo=dotnet&logoColor=white" alt="Semantic Kernel"/>
+  <img src="https://img.shields.io/badge/LLM%20Integration-000000.svg?style=for-the-badge" alt="LLM Integration"/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-6A5ACD.svg?style=for-the-badge" alt="Prompt Engineering"/>
+</p>
 
 **Level 3: AI Infrastructure & Intelligent Systems**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Agentic%20AI-7B2CBF.svg?style=for-the-badge](https://img.shields.io/badge/Agentic%20AI-7B2CBF.svg?style=for-the-badge)" alt="Agentic AI"/>
-&#x20; \<img src="[https://img.shields.io/badge/RAG-00897B.svg?style=for-the-badge](https://img.shields.io/badge/RAG-00897B.svg?style=for-the-badge)" alt="RAG"/>
-&#x20; \<img src="[https://img.shields.io/badge/Qdrant-DC244C.svg?style=for-the-badge&logo=qdrant&logoColor=white](https://img.shields.io/badge/Qdrant-DC244C.svg?style=for-the-badge\&logo=qdrant\&logoColor=white)" alt="Qdrant"/>
-&#x20; \<img src="[https://img.shields.io/badge/Vector%20Databases-455A64.svg?style=for-the-badge](https://img.shields.io/badge/Vector%20Databases-455A64.svg?style=for-the-badge)" alt="Vector Databases"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Agentic%20AI-7B2CBF.svg?style=for-the-badge" alt="Agentic AI"/>
+  <img src="https://img.shields.io/badge/RAG-00897B.svg?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Qdrant-DC244C.svg?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant"/>
+  <img src="https://img.shields.io/badge/Vector%20Databases-455A64.svg?style=for-the-badge" alt="Vector Databases"/>
+</p>
 
 ---
 
@@ -159,28 +197,28 @@ I'm currently expanding my expertise into **Applied AI, Agentic AI, LLM-based ap
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=ysargar500&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=ysargar500\&theme=tokyonight\&hide_border=true)" height="170" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ysargar500&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=ysargar500&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=ysargar500\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" height="170" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=ysargar500&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="170" alt="GitHub Stats"/>
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ysargar500&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ysargar500\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ysargar500&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages"/>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### Let's Connect and Build Something Meaningful! 🚀
 
-\<a href="[https://github.com/ysargar500](https://github.com/ysargar500)">GitHub\</a> •
-\<a href="[https://www.linkedin.com/in/yash-sargar-30v05/](https://www.linkedin.com/in/yash-sargar-30v05/)">LinkedIn\</a> •
-\<a href="mailto\:yashsargar2000\@gmail.com">Email\</a>
+<a href="https://github.com/ysargar500">GitHub</a> •
+<a href="https://www.linkedin.com/in/yash-sargar-30v05/">LinkedIn</a> •
+<a href="mailto:yashsargar2000@gmail.com">Email</a>
 
 *Building, engineering, experimenting, and continuously learning.*
 
-\</div>
+</div>
