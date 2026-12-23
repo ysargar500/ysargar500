@@ -200,6 +200,7 @@ I'm currently expanding my expertise into **Applied AI, Agentic AI, LLM-based ap
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=ysargar500&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats"/>
+</br>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ysargar500&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
 
