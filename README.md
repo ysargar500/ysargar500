@@ -199,13 +199,13 @@ I'm currently expanding my expertise into **Applied AI, Agentic AI, LLM-based ap
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ysargar500&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak"/>
+<img src="https://github-readme-stats.vercel.app/api?username=ysargar500&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats"/>
 
-<br/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ysargar500&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=ysargar500&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="170" alt="GitHub Stats"/>
+<img src="https://streak-stats.demolab.com?user=ysargar500&theme=tokyonight&hide_border=true" height="180" alt="GitHub Streak"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ysargar500&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages"/>
+</div>
 
 </div>
 
