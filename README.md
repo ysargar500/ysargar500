@@ -202,24 +202,24 @@ I'm currently expanding my expertise into **Applied AI, Agentic AI, LLM-based ap
 
   <!-- Top Row: GitHub Stats -->
   <img
+    src="https://streak-stats.demolab.com?user=ysargar500&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+    height="180"
+  />
+  <br/>
+
+  <!-- Bottom Row: Languages and Streak -->
+  <img
     src="https://github-readme-stats.vercel.app/api?username=ysargar500&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400"
     alt="YASH SARGAR's GitHub Stats"
     height="180"
   />
-
-  <br/>
-
-  <!-- Bottom Row: Languages and Streak -->
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=ysargar500&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400"
     alt="Most Used Languages"
     height="180"
   />
-  <img
-    src="https://streak-stats.demolab.com?user=ysargar500&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-    height="180"
-  />
+  
 
 </div>
 
